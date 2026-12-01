@@ -17,7 +17,8 @@
     GTK test is stable, the build checks the 55-column limit of the
     examples and the links every week, and the book links to an errata
     form and to `resource.zip`. Fixed the errata still open on the
-    Savannah tracker of the original book.
+    Savannah tracker of the original book, and recorded the review in
+    Appendix J.
 
 -   11/24/2026 - Version 4.0 - Israel Roldan (AirvZxf). Started the
     x86-64 edition from Version 3.0 of the x86 32-bit edition: renamed
