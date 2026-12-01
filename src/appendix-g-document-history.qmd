@@ -1,5 +1,24 @@
 # Document History {#appendix-g-document-history}
 
+-   11/30/2026 - Version 4.1 - Israel Roldan (AirvZxf). Added Appendix L
+    (the registers and the flags), Appendix M (the System V calling
+    sequence step by step), Appendix N (the fetch-execute cycle),
+    Appendix O (optimized versions of a function) and Appendix P (a
+    comparison with AArch64), more instructions in Appendix B, review
+    questions on the x86-64 material and an index in the PDF edition.
+    Chapter 2 gained diagrams of the addressing modes and of registers
+    versus memory, Chapter 3 shows broken programs and their errors,
+    Chapter 4 walks through a complete function call, Chapter 5 starts
+    with Hello, World! and splits the program walkthrough, Chapter 6
+    shows the records with `hexdump`, and Chapter 9 explains Intel CET
+    in a box. Every captured output in the book is now checked against
+    the real tools, the book shows parts of the example sources by
+    snippet name, Appendix J and the README state the updated goals, the
+    GTK test is stable, the build checks the 55-column limit of the
+    examples and the links every week, and the book links to an errata
+    form and to `resource.zip`. Fixed the errata still open on the
+    Savannah tracker of the original book.
+
 -   11/24/2026 - Version 4.0 - Israel Roldan (AirvZxf). Started the
     x86-64 edition from Version 3.0 of the x86 32-bit edition: renamed
     the Modified Version to *Assembly from the Ground Up: x86-64
