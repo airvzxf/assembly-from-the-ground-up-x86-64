@@ -231,7 +231,7 @@ On most instructions which have two operands, the first one is the
 source operand and the second one is the destination. Note that in these
 cases, the source operand is not modified at all. Other instructions of
 this type are, for example, `addq`, `subq`, and `imulq`.
-These add/subtract/multiply the source operand from/to/by the
+These add/subtract/multiply the source operand to/from/by the
 destination operand and save the result in the destination operand.
 Other instructions may have an operand hardcoded in. `idivq`, for
 example, requires that the dividend be in _%rax_, and _%rdx_ be zero, and the
@@ -965,7 +965,8 @@ FINAL ADDRESS =
 
 `ADDRESS_OR_OFFSET` and `MULTIPLIER` must both be constants, while the
 other two must be registers. If any of the pieces is left out, it is
-just substituted with zero in the equation.
+just substituted with zero in the equation, except `MULTIPLIER`, which
+is 1 when left out.
 
 All of the addressing modes mentioned in
 [Data Accessing Methods](02-computer-architecture.qmd#data-accessing-methods)

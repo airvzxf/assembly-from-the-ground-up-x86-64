@@ -126,5 +126,33 @@
 
 ### Pending in the official website.
 
-- [ ] Apply the bugs reported in the official resource page: [https://savannah.nongnu.org/bugs/?group=pgubook](https://savannah.nongnu.org/bugs/?group=pgubook).
-- [ ] Apply the support requests in the official resource page: [https://savannah.nongnu.org/support/?group=pgubook](https://savannah.nongnu.org/support/?group=pgubook).
+- [x] Apply the bugs reported in the official resource page: [https://savannah.nongnu.org/bugs/?group=pgubook](https://savannah.nongnu.org/bugs/?group=pgubook).
+  Reviewed all 49 bugs (2004–2022) against the x86-64 edition.
+  - Fixed now: #47254 (introduction typo), #103640 support item and
+    #24796 (Chapter 2: general-purpose registers; immediate, direct and
+    indirect addressing told apart), #11930 (an omitted multiplier is 1)
+    and #22205 (to/from/by) in Chapter 3, #10859 and #12272 (the
+    `end_convert_loop` label is used) in Chapter 5.
+  - Already fixed earlier or by the x86-64 rewrite: #8286, #8287, #8787,
+    #10021, #10028, #10033, #10826, #10860, #10878, #10883, #10885,
+    #11159, #11204, #11593, #13402, #14321, #14396, #15331, #15658,
+    #16993, #17654, #17655, #17893, #18506, #19918, #21570, #22256,
+    #23077, #24773, #24791, #25371, #26230, #32775, #37426, #37651,
+    #40658, #48806, #52205, #59369, #62140, #12042 (Appendix L).
+  - Don't apply: #10884 (the code font, DejaVu Sans Mono, tells `l` and
+    `1` apart), #34698 (old GPG signatures; releases are on GitHub now),
+    #10418 (a 2004 wish list: the C library is Chapter 8 and other
+    architectures are Appendix P; Windows, BSD and inline assembly are
+    out of scope).
+- [x] Apply the support requests in the official resource page: [https://savannah.nongnu.org/support/?group=pgubook](https://savannah.nongnu.org/support/?group=pgubook).
+  Reviewed all 11 support requests.
+  - Done: #103641 (the sources are in resource.zip), #104537 (Chapter 9
+    uses `brk` and `mmap`), #106602 (the programs are 64-bit and run on
+    current Linux), #103640 (see the bugs above), #107109 (Chapter 3
+    uses one label name).
+  - Answered by the book: #105971 (`movl` with the letter l; the code
+    font tells them apart), #106257 (the `heynow.txt` exercise has a
+    solution in Appendix K).
+  - Don't apply: #103023 (the old Savannah download page), #103642 (an
+    A4 PDF; the book builds in US Letter only), #108564 (Texinfo; the
+    book is built with Quarto into HTML, PDF and ePUB).
