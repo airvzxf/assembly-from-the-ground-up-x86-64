@@ -248,8 +248,8 @@ do so, let\'s think about what we need to do to get the job done:
 
 -   Begin the program by opening the necessary files.
 
-Notice that I\'ve specified things in reverse order that they will be
-done. That\'s a useful trick in writing complex programs - first decide
+Notice that I\'ve specified things in the reverse of the order in
+which they will be done. That\'s a useful trick in writing complex programs - first decide
 the meat of what is being done. In this case, it\'s converting blocks of
 characters to upper-case. Then, you think about what all needs to be
 setup and processed to get that to happen. In this case, you have to
@@ -451,8 +451,9 @@ the end, we jump back to the beginning of the loop (the `convert_loop`
 label). If we are at the end, it simply continues on to the end of the
 function. Because we are modifying the buffer directly, we don\'t need
 to return anything to the calling program - the changes are already in
-the buffer. The label `end_convert_loop` is not needed, but it\'s there
-so it\'s easy to see where the parts of the program are. Notice that the
+the buffer. The label `end_convert_loop` also marks the end of the loop for the
+check at the start of the function, which jumps there when the buffer
+is empty. Notice that the
 function only uses caller-saved registers (_%rax_, _%rcx_, _%rdi_ and
 _%rsi_), so it doesn\'t need to save any register for its caller.
 

@@ -104,7 +104,7 @@ the memory are your data bus.
 
 In addition to the memory on the outside of the processor, the processor
 itself has some special, high-speed memory locations called
-registers. There are two kinds of registers - *general
+registers. There are two kinds of registers - *general-purpose
 registers* and *special-purpose registers*. General-purpose
 registers are where the main action happens.
 Addition, subtraction, multiplication, comparisons, and other
@@ -406,8 +406,10 @@ instruction contains a register that contains a pointer to where the
 data should be accessed. For example, if we used indirect addressing
 mode and specified the _%rax_ register, and the _%rax_ register contained the
 value 4, whatever value was at memory location 4 would be used. In
-direct addressing, we would just load the value 4, but in indirect
-addressing, we use 4 as the address to use to find the data we want.
+immediate mode, we would just load the value 4. In direct addressing,
+the address 4 would be written in the instruction itself. In indirect
+addressing, the instruction only names the register, and the address
+4 comes from the register's contents.
 
 ```{.text}
 %rax:  4 ------------+
