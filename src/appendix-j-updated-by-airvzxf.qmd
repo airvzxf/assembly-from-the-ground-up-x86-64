@@ -10,6 +10,17 @@ Python, and never needs the 32-bit material.
 
 All the information is in my [GitHub repository][AJ-MyGitHubRepository]. To check the progress of this project and the pending reviews go to the [TO-DO\'s][AJ-MyTodoList] list. The scripts `make.bash` and `test.bash` assemble, link and test every one of the [example programs][AJ-AsmSourceCode], including the solutions of Appendix K, and the build checks that they follow the rules of the book: a non-executable stack and no absolute addresses.
 
+This edition also applies the errata that readers sent to the book\'s
+official page on Savannah: the [bug reports][AJ-SavannahBugs] and the
+[support requests][AJ-SavannahSupport]. In November 2026 I reviewed the
+49 bug reports and 11 support requests against this edition and fixed
+the ones that still applied: a typo in the introduction, the
+general-purpose registers and the addressing modes in Chapter 2, the
+multiplier of indexed addressing and the order of the source and
+destination operands in Chapter 3, and the `end_convert_loop` label in
+Chapter 5. Most of the other reports were already fixed by the 64-bit
+rewrite, were not errors, or asked for other formats or topics.
+
 Motivations {#motivations}
 -----------
 
@@ -32,6 +43,8 @@ Motivations {#motivations}
 [AJ-MyGitHubRepository]: https://github.com/airvzxf/assembly-from-the-ground-up-x86-64
 [AJ-MyTodoList]: https://github.com/airvzxf/assembly-from-the-ground-up-x86-64/blob/main/TODO.md
 [AJ-X86-32Edition]: https://github.com/airvzxf/assembly-from-the-ground-up-x86-32
+[AJ-SavannahBugs]: https://savannah.nongnu.org/bugs/?group=pgubook
+[AJ-SavannahSupport]: https://savannah.nongnu.org/support/?group=pgubook
 [AJ-NASM]: https://nasm.us/
 [AJ-FASM]: https://flatassembler.net/
 [AJ-AsmSourceCode]: https://github.com/airvzxf/assembly-from-the-ground-up-x86-64/tree/main/src/resource/asm
