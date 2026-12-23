@@ -7,7 +7,14 @@ timeout = 30
 
 # 429 Too Many Requests and 503 Service Unavailable (which github.com
 # answers to robots under load) mean the site is up but limits robots.
-accept = ["200..=299", "429", "503"]
+# 502 Bad Gateway is an outage of the server, not a broken link. The
+# report counts these as successful and doesn't list them.
+accept = ["200..=299", "429", "502", "503"]
+
+# A site that doesn't answer in time is usually down for a while. The
+# timeouts don't fail the check, but the job summary still lists them:
+# a link that is there week after week needs a look.
+accept_timeouts = true
 
 # Sites that can't be checked by a robot. Check them by hand from time
 # to time with a browser.
@@ -26,4 +33,5 @@ exclude = [
   # Time out from GitHub runners, but work from other networks.
   '^https?://www\.gnu\.org/',
   '^https?://blog\.k3170makan\.com/',
+  '^https?://csapp\.cs\.cmu\.edu/',
 ]
